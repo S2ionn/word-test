@@ -1,2 +1,1 @@
-# wordmaster-test
-단어 시험지 만들기
+# 단어테스트
